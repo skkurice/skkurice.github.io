@@ -514,3 +514,8 @@ a.ob-card:hover { border-color: var(--rule-strong); }
 .group-photo figcaption { margin-top: .6rem; font-size: .85rem; color: var(--muted); }
 .photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.5rem; padding: 2rem 0 3rem; }
 .photo-grid .photo-wide { grid-column: 1 / -1; }
+/* Home: keep the heading, group photo and caption within one screen on desktop (the photo is 3:2) */
+.photo-fit { scroll-margin-top: 5.3rem; }
+@media (min-height: 520px) {
+  .photo-fit { max-width: calc((100vh - 12.6rem - 18px) * 1.5); margin-inline: auto; }
+}
