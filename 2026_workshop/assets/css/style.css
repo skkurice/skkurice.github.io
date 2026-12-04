@@ -512,3 +512,5 @@ a.ob-card:hover { border-color: var(--rule-strong); }
 .group-photo { margin: 0; }
 .group-photo img { display: block; width: 100%; height: auto; border: 1px solid var(--rule); }
 .group-photo figcaption { margin-top: .6rem; font-size: .85rem; color: var(--muted); }
+.photo-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.5rem; padding: 2rem 0 3rem; }
+.photo-grid .photo-wide { grid-column: 1 / -1; }
