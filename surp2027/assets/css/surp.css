@@ -2,3 +2,5 @@
 .section-top h2.label { margin-top: 40px; }
 .section-top h2.label:first-child { margin-top: 0; }
 .steps { margin: 0 0 0 1.2em; } .steps li { margin: 0 0 6px; }
+.footer a.footer-name { color: var(--ink); text-decoration: none; }
+.footer a.footer-name:hover { text-decoration: underline; text-underline-offset: 3px; }
